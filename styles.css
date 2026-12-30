@@ -3095,3 +3095,21 @@ h1.hero-h1 .accent { color: var(--orange-light); font-style: normal; }
   .sticky-buy .btn { white-space: normal; text-align: center; }
   .sticky-buy .btn svg { display: none; }
 }
+
+/* Zachowaj marginesy także przy małej szerokości ekranu. */
+@media (max-width: 430px) {
+  .stats-grid, .prev-stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .stat, .prev-stat-card { padding: 18px 12px; overflow-wrap: anywhere; }
+  .stat .n { font-size: clamp(30px, 8.6vw, 36px); }
+  .about-grid { grid-template-columns: minmax(0, 1fr); overflow-wrap: anywhere; }
+  .callout-card { gap: 14px; padding: 18px; }
+  .host-top { grid-template-columns: 35% minmax(0, 1fr); }
+  .host-header { padding: 16px 12px 16px 8px; overflow-wrap: anywhere; }
+  .host-name { font-size: 23px; }
+  .prev-stats { padding-inline: 12px; }
+  .prev-stat-card { padding-inline: 6px; }
+}
+@media (max-width: 359px) {
+  .stat .l { font-size: 14px; }
+  .prev-stats-grid { grid-template-columns: minmax(0, 1fr); }
+}
