@@ -119,9 +119,8 @@ function Organizer() {
 
 function Partners() {
   const logos = [
-    { src: "assets/partner1.png", alt: "Partner 1" },
-    { src: "assets/partner2.png", alt: "Partner 2" },
-    null, null, null, null,
+    { src: "assets/partner1.png", alt: "Smart" },
+    { src: "assets/partner2.png", alt: "Up Bonus" },
   ];
   return (
     <section className="partners-section section-pad" id="partnerzy">
@@ -139,12 +138,9 @@ function Partners() {
         </div>
 
         <div className="partners-grid">
-          {logos.map((p, i) => (
-            <div className={`partner-logo-slot${p ? ' partner-logo-slot--filled' : ''}`} key={i} aria-label={p ? p.alt : `Miejsce na logo partnera ${i + 1}`}>
-              {p
-                ? <img src={p.src} alt={p.alt} className="partner-logo-img"/>
-                : <span className="partner-logo-label">Logo partnera</span>
-              }
+          {logos.map(logo => (
+            <div className="partner-logo-slot" key={logo.src}>
+              <img src={logo.src} alt={logo.alt} className="partner-logo-img"/>
             </div>
           ))}
         </div>
@@ -345,14 +341,6 @@ function Footer() {
                   <circle cx="4" cy="4" r="2"/>
                 </svg>
               </a>
-            </div>
-          </div>
-          <div>
-            <h4>Partnerzy 2026</h4>
-            <div className="partners">
-              {[1,2,3,4,5,6].map(n => (
-                <span className="partner-chip partner-chip-logo" key={n}>LOGO</span>
-              ))}
             </div>
           </div>
         </div>
